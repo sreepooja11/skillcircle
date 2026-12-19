@@ -1,0 +1,6 @@
+{
+  "name": "SkillCircle",
+  "description": "Learn. Share. Connect. Grow. A real full-stack student skill-sharing platform with live classes, real-time chat, student promo feed, and moderation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
